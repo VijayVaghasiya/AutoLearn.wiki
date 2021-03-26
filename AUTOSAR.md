@@ -1,2 +1,2 @@
 ## COM
-Com, 
+[Com](https://github.com/VijayVaghasiya/AutoLearn/wiki/Com), 
