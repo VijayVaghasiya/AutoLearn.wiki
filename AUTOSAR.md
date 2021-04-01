@@ -9,3 +9,5 @@
 | CanIf | CAN Interface            |ECU Abstraction Layer|
 |       |CAN Transceiver Driver    |ECU Abstraction Layer|
 | Can   | CAN Driver               |MCAL Layer           |
+
+BSWM : [Basic Software Mode Manager](https://sandeeptiwari.com/basic-software-mode-manager-autosar-bswm/)
